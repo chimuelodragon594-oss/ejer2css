@@ -1,0 +1,38 @@
+body {
+    font-family: "Segoe UI", Verdana, sans-serif;
+    background-color: #f8fafc;
+    padding: 20px;
+}
+.contenedor-contrato {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fffdf5;
+    border: 1px solid #fef08a;
+    padding: 20px 25px;
+}
+.cabecera-logistica {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.cabecera-logistica h2 {
+    color: #14532d;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.cabecera-logistica p {
+    font-style: italic;
+    color: gray;
+}
+.tarjeta-musico {
+    background-color: #ffffff;
+    border-left: 5px solid #d97706;
+    border-top: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px;
+}
+.info-evento {
+    color: #b45309;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
